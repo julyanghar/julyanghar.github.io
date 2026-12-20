@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yilin Yang | AI Systems | University of Houston</title>
+  <meta name="description" content="Yilin Yang is a computer science Ph.D. student at the University of Houston working on LLM serving, speculative decoding, and inference for AI agents.">
+  <link rel="icon" href="assets/yy.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="email" viewBox="0 0 24 24"><rect x="2.2" y="4.4" width="19.6" height="15.2" rx="2.3"/><path d="m3.2 6 8.8 7 8.8-7"/></symbol>
+    <symbol id="github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .9a11.4 11.4 0 0 0-3.6 22.2c.57.1.78-.25.78-.55v-2.12c-3.17.69-3.84-1.34-3.84-1.34-.52-1.32-1.27-1.68-1.27-1.68-1.04-.7.08-.69.08-.69 1.15.08 1.75 1.18 1.75 1.18 1.02 1.74 2.67 1.24 3.32.94.11-.73.4-1.24.73-1.53-2.53-.29-5.19-1.27-5.19-5.64 0-1.25.44-2.27 1.17-3.07-.12-.29-.5-1.45.11-3.02 0 0 .96-.31 3.14 1.17a10.82 10.82 0 0 1 5.71 0c2.18-1.48 3.14-1.17 3.14-1.17.62 1.57.23 2.73.12 3.02.73.8 1.17 1.82 1.17 3.07 0 4.38-2.67 5.35-5.21 5.63.41.36.78 1.05.78 2.12v3.14c0 .31.21.66.79.55A11.4 11.4 0 0 0 12 .9Z"/></symbol>
+    <symbol id="linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M3.4 1.6h17.2c1 0 1.8.8 1.8 1.8v17.2c0 1-.8 1.8-1.8 1.8H3.4c-1 0-1.8-.8-1.8-1.8V3.4c0-1 .8-1.8 1.8-1.8ZM5 9.3v9.9h3.1V9.3Zm1.55-5a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 1 0 0-3.6Zm3.6 5v9.9h3.08v-4.9c0-1.28.24-2.54 1.86-2.54 1.6 0 1.62 1.5 1.62 2.62v4.82h3.1v-5.45c0-2.69-.58-4.69-3.66-4.69a3.23 3.23 0 0 0-2.95 1.62h-.04V9.3Z"/></symbol>
+    <symbol id="file" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-11Zm0 0v6h6M8 13h8M8 17h6"/></symbol>
+    <symbol id="quote" viewBox="0 0 24 24"><path d="M9 5H3v7h4c0 3-1 4-4 5v2c5-1 6-4 6-8ZM21 5h-6v7h4c0 3-1 4-4 5v2c5-1 6-4 6-8Z"/></symbol>
+    <symbol id="expand" viewBox="0 0 24 24"><path d="M14.5 4H20v5.5M20 4l-6.5 6.5m-4 9.5H4v-5.5M4 20l6.5-6.5"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="branch" viewBox="0 0 24 24"><circle cx="6" cy="5" r="2.5"/><circle cx="6" cy="19" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M6 8v8m12 0v-6a5 5 0 0 0-5-5h-1m3 3-3-3 3-3"/></symbol>
+  </svg>
+  <a class="skip" href="#research">Skip to research</a>
+  <header>
+    <div class="wrap bar">
+      <a class="signature" href="#about" aria-label="Yilin Yang, home"><img src="assets/signature.svg" alt="Yilin Yang" width="138" height="50"></a>
+      <nav aria-label="Main navigation" id="navigation">
+        <a href="#about" aria-current="location">About</a>
+        <a href="#news">News</a>
+        <a href="#research">Research</a>
+        <a href="#open-source">Open Source</a>
+        <a href="#experience">Education</a>
+      </nav>
+      <a class="cv" href="assets/Yilin-Yang-CV.pdf" target="_blank" rel="noopener" aria-label="View CV (PDF)"><svg><use href="#file"/></svg>CV</a>
+      <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="Toggle navigation">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" aria-labelledby="name">
+      <div class="wrap introduction">
+        <h1 id="name">Yilin Yang <span lang="zh-Hans">杨易霖</span></h1>
+        <div class="portrait"><img src="assets/yilin-yang.jpg" width="906" height="771" alt="Portrait of Yilin Yang"></div>
+        <div class="bio">
+          <p>I’m a Ph.D. student in Computer Science at the <a href="https://www2.cs.uh.edu/">University of Houston</a>, advised by <a href="https://chengmingzh8.github.io/">Prof. Chengming Zhang</a>.</p>
+          <p>I work on <strong>LLM serving</strong>, <strong>speculative decoding</strong>, and <strong>inference for AI agents</strong>. I study where models repeat work and build systems that can safely skip it.</p>
+        </div>
+        <div class="contacts">
+          <a href="mailto:julyang5216@gmail.com"><svg><use href="#email"/></svg>Email</a>
+          <a href="https://github.com/julyanghar"><svg><use href="#github"/></svg>GitHub</a>
+          <a href="https://www.linkedin.com/in/yang-yilin-4b0b9222b/"><svg><use href="#linkedin"/></svg>LinkedIn</a>
+        </div>
+      </div>
+    </section>
+    <div class="wrap content">
+      <section id="news" aria-labelledby="news-title">
+        <div class="heading">
+          <h2 id="news-title">News</h2>
+          <button id="more-news" aria-expanded="false" aria-controls="older-news"><span>Show all</span><svg><use href="#down"/></svg></button>
+        </div>
+        <ul class="timeline">
+          <li><time datetime="2026-12">Dec 2026</time><div>Our paper on <a href="#moco">MoCo</a>, a method for compressing video and audio tokens, was accepted to <b>ICLR 2027</b>.</div></li>
+          <li><time datetime="2026-11">Nov 2026</time><div>Two first-author papers on <a href="#agents">deep research agents</a> and <a href="#tosc">VLM hallucination</a> were accepted to <b>AAAI 2027</b>.</div></li>
+          <li><time datetime="2026-08">Aug 2026</time><div><a href="https://github.com/sgl-project/SpecForge/pull/705">SpecForge</a> merged my changes to reduce memory use during EAGLE-3 training.</div></li>
+          <li><time datetime="2025-08">Aug 2025</time><div>I started my Ph.D. at the University of Houston with a <b>Presidential Fellowship</b>.</div></li>
+        </ul>
+        <ul class="timeline" id="older-news" hidden>
+          <li><time datetime="2023-12">Dec 2023</time><div>I completed my Master of Computer Science at the University of Illinois Urbana-Champaign.</div></li>
+        </ul>
+      </section>
+
+      <section id="research" aria-labelledby="research-title">
+        <div class="heading"><h2 id="research-title">Selected Research</h2></div>
+        <article id="agents">
+          <button class="figure agent-figure" aria-label="Explore the deep research agent diagram" data-view="agents">
+            <svg class="diagram" viewBox="0 0 320 188" aria-hidden="true">
+              <defs>
+                <g id="note">
+                  <path d="M0 5Q0 0 5 0H41L53 12V62Q53 67 48 67H5Q0 67 0 62Z" fill="white" stroke="#5782bc" stroke-width="1.6"/>
+                  <path d="M41 1v11h11" fill="#dceeff" stroke="#5782bc" stroke-width="1.4"/>
+                  <path d="M10 17h20M10 26h32M10 35h27M10 44h32M10 53h19" stroke="#acc1dd" stroke-width="3" stroke-linecap="round"/>
+                </g>
+                <marker id="tip" markerWidth="7" markerHeight="7" refX="5" refY="3" orient="auto"><path d="m0 0 6 3-6 3Z" fill="#3871b8"/></marker>
+              </defs>
+              <g fill="none" stroke="#3871b8" stroke-width="1.8" marker-end="url(#tip)">
+                <path d="M85 93C128 93 112 46 160 46"/>
+                <path d="M85 93C145 93 172 118 235 118"/>
+                <path d="M201 78q0 17 29 21" stroke-dasharray="3.5 3"/>
+              </g>
+              <g class="source"><use href="#note" x="28" y="56"/><rect x="35" y="85" width="39" height="11" rx="3" fill="#ffc15b"/><path d="M39 90.5h29" stroke="#b67816" stroke-width="1.8"/></g>
+              <g class="copy first"><use href="#note" x="170" y="11"/><rect x="176" y="32" width="40" height="10" rx="3" fill="#ffc15b"/><path d="M180 37h30" stroke="#b67816" stroke-width="1.8"/></g>
+              <g class="copy last"><use href="#note" x="244" y="80"/><rect x="250" y="118" width="40" height="11" rx="3" fill="#ffc15b"/><path d="M254 123.5h30" stroke="#b67816" stroke-width="1.8"/></g>
+              <g class="figure-label"><text x="54" y="145">Summary</text><text x="118" y="28">Supervisor</text><text x="270" y="168">Report</text></g>
+              <text x="151" y="140" font-size="14" fill="#3267a4" text-anchor="middle" font-style="italic">Reuse</text>
+            </svg>
+            <svg class="enlarge"><use href="#expand"/></svg>
+          </button>
+          <div class="description">
+            <div class="venue">AAAI 2027</div>
+            <h3><a href="https://arxiv.org/abs/2612.09298">Once Generated, Many Times Served: Characterizing and Exploiting Content Recycling in Deep Research Agent Inference</a></h3>
+            <p class="authors"><b>Yilin Yang</b>, Weidong Shi, Chengming Zhang</p>
+            <p>Agents often reread and copy text they generated earlier. Reusing cached computation and choosing a drafter for each call cut end-to-end latency by <b>33.7% to 45.0%</b> over vLLM.</p>
+            <div class="actions">
+              <a href="https://arxiv.org/abs/2612.09298"><svg><use href="#file"/></svg>Paper</a>
+              <button data-cite="agents"><svg><use href="#quote"/></svg>BibTeX</button>
+            </div>
+          </div>
+          <template>One researcher writes a summary. The supervisor reads it in several rounds, and the writer may copy it into the final report. Each orange span marks the same text. We selectively refresh its cached keys and values, then predict how much the next call will copy to choose between a suffix drafter and EAGLE-3.</template>
+        </article>
+
+        <article id="tosc">
+          <button class="figure triplet" data-view="tosc" aria-label="Explore the TOSC-Bench example">
+            <span class="examples">
+              <span><img src="assets/tosc-original.jpg" alt="Laptop on a desk" width="207" height="105">Original</span>
+              <span><img src="assets/tosc-removed.jpg" alt="Desk after the laptop has been removed" width="207" height="105">Removed</span>
+              <span><img src="assets/tosc-replaced.jpg" alt="Book on the same desk" width="207" height="105">Replaced</span>
+            </span>
+            <svg class="enlarge"><use href="#expand"/></svg>
+          </button>
+          <div class="description">
+            <div class="venue">AAAI 2027</div>
+            <h3><a href="https://arxiv.org/abs/2602.10425">Faithful Object-State Updating: A Triadic Benchmark and Alignment Instantiation for VLM Hallucination</a></h3>
+            <p class="authors"><b>Yilin Yang</b>, Zhenghui Guo, Yuke Wang, Sheng Di, Chengming Zhang</p>
+            <p>Does a vision-language model notice when an object changes? The strongest model we tested recognized the original object <b>97.2%</b> of the time, yet got all three images right in only <b>32.7%</b> of cases.</p>
+            <div class="actions">
+              <a href="https://arxiv.org/abs/2602.10425"><svg><use href="#file"/></svg>Paper</a>
+              <button data-cite="tosc"><svg><use href="#quote"/></svg>BibTeX</button>
+            </div>
+          </div>
+          <template>In the first image the model should mention the laptop. In the second it should stop mentioning it. In the third it should identify the book. A model that avoids naming objects may look better on a hallucination metric, but it will fail this test. These images are from Figure 1 of our paper.</template>
+        </article>
+
+        <article id="moco">
+          <button class="figure" data-view="moco" aria-label="Explore how MoCo divides a token budget between video and audio">
+            <svg class="diagram" viewBox="0 0 320 188" aria-hidden="true">
+              <defs>
+                <g id="ten-tokens">
+                  <rect width="8" height="12" rx="2"/><rect x="11" width="8" height="12" rx="2"/>
+                  <rect x="22" width="8" height="12" rx="2"/><rect x="33" width="8" height="12" rx="2"/>
+                  <rect x="44" width="8" height="12" rx="2"/><rect x="55" width="8" height="12" rx="2"/>
+                  <rect x="66" width="8" height="12" rx="2"/><rect x="77" width="8" height="12" rx="2"/>
+                  <rect x="88" width="8" height="12" rx="2"/><rect x="99" width="8" height="12" rx="2"/>
+                </g>
+              </defs>
+              <g class="figure-label"><text x="119" y="30">40 tokens</text><text x="256" y="30">10 kept</text>
+                <text x="34" y="70">Video</text><text x="34" y="130">Audio</text>
+              </g>
+              <g fill="#538acb"><use href="#ten-tokens" x="66" y="52"/><use href="#ten-tokens" x="66" y="68"/></g>
+              <g fill="#e8a144"><use href="#ten-tokens" x="66" y="112"/><use href="#ten-tokens" x="66" y="128"/></g>
+              <path d="M183 66h22m-6-6 6 6-6 6m-16 54h22m-6-6 6 6-6 6" fill="none" stroke="#607d9e" stroke-width="2"/>
+              <g fill="#3575be" transform="translate(218 58)">
+                <rect width="9" height="16" rx="2"/><rect x="12" width="9" height="16" rx="2"/>
+                <rect x="24" width="9" height="16" rx="2"/><rect x="36" width="9" height="16" rx="2"/>
+                <rect x="48" width="9" height="16" rx="2"/><rect x="60" width="9" height="16" rx="2"/>
+                <rect x="72" width="9" height="16" rx="2"/>
+              </g>
+              <g fill="#d98b27" transform="translate(242 118)">
+                <rect width="9" height="16" rx="2"/><rect x="12" width="9" height="16" rx="2"/><rect x="24" width="9" height="16" rx="2"/>
+              </g>
+              <text x="160" y="169" text-anchor="middle" font-size="14" fill="#3267a4">25% retention</text>
+            </svg>
+            <svg class="enlarge"><use href="#expand"/></svg>
+          </button>
+          <div class="description">
+            <div class="venue">ICLR 2027</div>
+            <h3><a href="https://openreview.net/forum?id=vohsxSCNbz">MoCo: Modality-Aware Decoder-Side Token Compression for Video&ndash;Audio OmniLLMs</a></h3>
+            <p class="authors">Zhenghui Guo, <b>Yilin Yang</b>, Yuanbin Man, Miao Yin, Weidong Shi, Rabimba Karanjai, Omprakash Gnawali, Chengming Zhang</p>
+            <p>MoCo gives video and audio separate token budgets so that audio tokens don’t crowd out visual evidence. On Qwen2.5-Omni-7B, it preserved <b>98.7%</b> of full-token performance while keeping <b>25%</b> of multimodal tokens.</p>
+            <div class="actions">
+              <a href="https://openreview.net/pdf?id=vohsxSCNbz"><svg><use href="#file"/></svg>Paper</a>
+              <button data-cite="moco"><svg><use href="#quote"/></svg>BibTeX</button>
+            </div>
+          </div>
+          <template>In this example, 40 input tokens become 10. With the 30% audio share used for Qwen2.5-Omni-7B, MoCo keeps 3 audio tokens and 7 video tokens. The question determines which tokens to keep within each group. MoCo prunes audio first and waits until a later decoder layer to select video tokens.</template>
+        </article>
+      </section>
+
+      <section id="open-source" aria-labelledby="code-title">
+        <div class="heading"><h2 id="code-title">Open Source</h2></div>
+        <article id="eagle">
+          <button class="figure" data-view="eagle" aria-label="Explore the EAGLE-3 training diagram">
+            <svg class="diagram graph" viewBox="0 0 320 188" aria-hidden="true">
+              <defs>
+                <g id="grid-row" stroke="currentColor" stroke-width="1.5" fill="white">
+                  <circle cx="0" r="6"/><circle cx="24" r="6"/><circle cx="48" r="6"/><circle cx="72" r="6"/><circle cx="96" r="6"/>
+                </g>
+                <g id="grid-body" color="#9cb6d5">
+                  <path stroke="currentColor" d="M0 0v90M24 0v90M48 0v90M72 0v90M96 0v90M0 0l72 90M24 0l72 90M48 0l48 60M72 0l24 30M0 30l48 60M0 60l24 30"/>
+                  <use href="#grid-row"/><use href="#grid-row" y="30"/><use href="#grid-row" y="60"/><use href="#grid-row" y="90"/>
+                </g>
+                <g id="retained" fill="#4a82c5">
+                  <path stroke="#4a82c5" stroke-width="2" fill="none" d="M0 0l72 90V0M24 0v30l48 60M48 0v60l24 30M24 0l48 60M48 0l24 30"/>
+                  <circle r="6"/><circle cx="24" r="6"/><circle cx="48" r="6"/><circle cx="72" r="6"/>
+                  <circle cx="24" cy="30" r="6"/><circle cx="48" cy="30" r="6"/><circle cx="72" cy="30" r="6"/>
+                  <circle cx="48" cy="60" r="6"/><circle cx="72" cy="60" r="6"/><circle cx="72" cy="90" r="7" fill="#eaa43e"/>
+                </g>
+              </defs>
+              <use href="#grid-body" x="27" y="35"/><circle cx="99" cy="125" r="7" fill="#eaa43e"/>
+              <path d="M143 80h33m-9-8 9 8-9 8" fill="none" stroke="#50739f" stroke-width="2.2"/>
+              <use class="pruned" href="#grid-body" x="198" y="35"/><use href="#retained" x="198" y="35"/>
+              <g class="figure-label"><text x="75" y="158">Full unroll</text><text x="246" y="158">Loss-reachable</text></g>
+            </svg>
+            <svg class="enlarge"><use href="#expand"/></svg>
+          </button>
+          <div class="description">
+            <h3><a href="https://github.com/julyanghar/efficient-eagle3-training">Efficient EAGLE-3 Drafter Training</a></h3>
+            <p>Only some tokens contribute to the training loss. I built a training system that skips computation that cannot affect those tokens. On 100 fixed agent traces repeated for 20 passes, it trained <b>3.74× faster</b> than SpecForge.</p>
+            <p>The SpecForge team merged my changes to trim loss computation and fix a warm-start issue.</p>
+            <div class="actions">
+              <a href="https://github.com/julyanghar/efficient-eagle3-training"><svg><use href="#github"/></svg>Code</a>
+              <a href="https://github.com/sgl-project/SpecForge/pull/705"><svg><use href="#branch"/></svg>PR #705</a>
+              <a href="https://github.com/sgl-project/SpecForge/pull/703"><svg><use href="#branch"/></svg>PR #703</a>
+            </div>
+          </div>
+          <template>In this simplified graph, the orange node contributes to the loss. Following its dependencies backward identifies the blue nodes that must still run. The other nodes can be skipped. In the 2,000-step agent benchmark, the median training time over two runs fell from 3,502 seconds to 936 seconds.</template>
+        </article>
+      </section>
+
+      <section id="experience" aria-labelledby="experience-title">
+        <div class="heading"><h2 id="experience-title">Education</h2></div>
+        <dl class="history">
+          <div><dt>University of Houston</dt><dd>Ph.D. in Computer Science, advised by Chengming Zhang</dd><dd class="current">I’m currently studying how looped language models can serve long and short requests together.</dd><dd>Aug 2025 - Present</dd></div>
+          <div><dt>University of Illinois Urbana-Champaign</dt><dd>Master of Computer Science</dd><dd>Aug 2022 - Dec 2023</dd></div>
+          <div><dt>Sichuan University</dt><dd>B.E. in Software Engineering</dd><dd>Sep 2018 - Jun 2022</dd></div>
+        </dl>
+        <div class="heading"><h2>Honors &amp; Awards</h2></div>
+        <dl class="history awards">
+          <div><dt>Presidential Fellowship</dt><dd>University of Houston</dd><dd>2025 - 2027</dd></div>
+          <div><dt>Outstanding Student of the Year</dt><dd>Sichuan University</dd><dd>2021</dd></div>
+        </dl>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>© 2026 Yilin Yang</span><a href="mailto:julyang5216@gmail.com">julyang5216@gmail.com</a></footer>
+  <dialog aria-labelledby="dialog-title">
+    <div class="dialog-top"><h2 id="dialog-title"></h2><button id="dismiss" aria-label="Close"><svg><use href="#close"/></svg></button></div>
+    <div id="details"></div>
+    <div class="dialog-actions"><span role="status"></span><button class="cv" id="copy">Copy BibTeX</button></div>
+  </dialog>
+</body>
+</html>
